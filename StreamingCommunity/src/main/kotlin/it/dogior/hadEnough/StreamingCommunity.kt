@@ -41,8 +41,8 @@ class StreamingCommunity(
     override var lang: String = "it",
     private val showLogo: Boolean = true
 ) : MainAPI() {
-    private val siteRootUrl = "https://streamingunity.technology/"
-    private val cdnHost = "cdn.streamingunity.technology"
+    private val siteRootUrl = "https://streamingcommunityz.rentals/"
+    private val cdnHost = "cdn.streamingcommunityz.rentals"
     private var inertiaVersion = ""
     private var decodedXsrfToken = ""
     private val headers = mapOf(
