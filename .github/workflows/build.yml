@@ -43,10 +43,7 @@ jobs:
           java-version: 17
 
       - name: Setup Android SDK
-        uses: |
-          export ANDROID_HOME="${ANDROID_HOME:-$ANDROID_SDK_ROOT}"
-          export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:$PATH"
-          yes | sdkmanager --licenses
+        uses: android-actions/setup-android@v4
 
       - name: Access Secrets
         env:
