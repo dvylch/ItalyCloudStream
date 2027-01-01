@@ -1,0 +1,49 @@
+[
+    {
+        "iconUrl": "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/master/AnimeUnity/animeunity_icon.png",
+        "fileHash": "sha256-0b15efcb7f59582fea10e8c20d783e93c0068a3e44beb51ea4268cabd6a64d8a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/dvylch/ItalyCloudStream",
+        "fileSize": 46816,
+        "status": 1,
+        "language": "it",
+        "authors": [
+            "DieGon"
+        ],
+        "tvTypes": [
+            "AnimeMovie",
+            "Anime",
+            "OVA"
+        ],
+        "version": 21,
+        "internalName": "AnimeUnity",
+        "description": "Anime da AnimeUnity",
+        "url": "https://raw.githubusercontent.com/dvylch/ItalyCloudStream/builds/AnimeUnity.cs3",
+        "name": "AnimeUnity"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/master/StreamingCommunity/streamingunity_icon.png",
+        "fileHash": "sha256-ca67062964554b4584f72edf6c50a6627c0608f91fe8c7849a6f57efb6b0ad63",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/dvylch/ItalyCloudStream",
+        "fileSize": 64707,
+        "status": 1,
+        "language": "it",
+        "authors": [
+            "Nanduuu03",
+            "DieGon",
+            "Dvylch"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie",
+            "Documentary",
+            "Cartoon"
+        ],
+        "version": 54,
+        "internalName": "StreamingCommunity",
+        "description": "Film e SerieTV da StreamingCommunity",
+        "url": "https://raw.githubusercontent.com/dvylch/ItalyCloudStream/builds/StreamingCommunity.cs3",
+        "name": "StreamingCommunity"
+    }
+]
