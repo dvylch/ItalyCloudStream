@@ -17,6 +17,11 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+      packages: read
+
     steps:
       - name: Checkout
         uses: actions/checkout@master
@@ -38,7 +43,20 @@ jobs:
           java-version: 17
 
       - name: Setup Android SDK
-        uses: android-actions/setup-android@v4
+        uses: |
+          export ANDROID_HOME="${ANDROID_HOME:-$ANDROID_SDK_ROOT}"
+          export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:$PATH"
+          yes | sdkmanager --licenses
+
+      - name: Access Secrets
+        env:
+          TMDB_API: ${{ secrets.TMDB_API }}
+          TMDB_API3: ${{ secrets.TMDB_API3 }}
+
+        run: |
+          cd $GITHUB_WORKSPACE/src
+          echo TMDB_API=$TMDB_API >> secrets.properties
+          echo TMDB_API3=$TMDB_API3 >> secrets.properties
 
       - name: Build Plugins
         run: |
